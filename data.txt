@@ -1,0 +1,3 @@
+name: Ironhack
+age: 25
+favorite color: Yellow
